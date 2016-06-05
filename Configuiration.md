@@ -115,6 +115,7 @@ give the apropriate user and password of an exissting user in linux client
 then as you are in telnet session
 
 > export DISPLAY=ip_of_tinycore_client:0
+
 > lxpanel
 
 
