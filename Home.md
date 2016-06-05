@@ -3,18 +3,20 @@ Welcome to the ipxeboot.github.io wiki!
 The tcLTA (tiny core linux terminal application) requires the following subsystems:
 
 
-1) IPXE (http://ipxe.org/) to get from Ubuntu (or other distro) web server via http the image of TinyCore.
+1) IPXE (http://ipxe.org/) in order to get from Linux web server via http the image of TinyCore. If not such server is present with IP=192.168.1.111 in the local network, the image will be downloaded from the http://ipxeboot.github.io/boot.txt
 
-2) Portable Web Server from yellowsoft (http://www.yellosoft.us/pinky) (Pinky web server written in ruby)
+2) Portable Web Server from yellowsoft (http://www.yellosoft.us/pinky) (Pinky web server written in ruby) in order to the Linux Server send the Tinycore image to the client, If not such server is present with IP=192.168.1.111 in the local network, the image will be downloaded from the http://ipxeboot.github.io/boot.txt
 
 3) TinyCore v3.84 (Xvesa) as thin client telnets to Ubuntu telnet server and forwards the display to thin client (TinyCore)
 
-4) Telnet Server xined telnetd
+4) Telnet Server "sudo install xined telnetd"
 
-5) Ubuntu (or other distro) + Telnet (from 4) + WebServer (from 2) (I used Ubuntu for implementation) and for this reason i refer to Ubuntu
+5) LxPanel "sudo instal lxpanel"
+
+6) MInt or Ubuntu (or other distro) + Telnet (from 4) + WebServer (from 2) (I used Mint 17.3 for implementation) and for this reason i refer to Mint
 
 
-The system does not forward all the desktop (even this is possible also) but only the specific programs that the thin client want to run. This is done by forwarding from Ubuntu to thin client only the LXDE panel ( or other panels ). From the panel the thin client can run whatever program wishes and saves to the server.
+The system does not forward all the desktop (even this is possible also) but only the specific programs that the thin client want to run. This is done by forwarding from Mint to thin client only the LXDE panel ( or other panels ). From the panel the thin client can run whatever program wishes and saves to the server.
 
 The whole system is extremely fast for the thin client ( extremely fast because the server allocates memory only for the running program). As a consequence many more thin clients can be served compared to other terminal projects
 
