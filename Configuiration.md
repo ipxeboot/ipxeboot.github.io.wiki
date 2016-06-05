@@ -30,9 +30,11 @@ You can download syslinux executable from ---
 3) Insert the diskette to the computer and boot it.
 
 
-Now the tinycore client wiill begin to download from
+**Now the tinycore client wiill begin to download from**
 
->http://ipxeboot.github.io/boot.txt
+> http://ipxeboot.github.io/boot.txt
+
+If the previous actions were succesfull  you can jump directly to telnet service configuration of linux server and bypass the wer server configuration
 
 ### Tinycore and WebServer Configuraion
 
@@ -92,3 +94,35 @@ In telnet file you can add more option like:
 > `only_from = 192.168.120.0/24 #Only users in 192.168.120.0 can access to`
 > `only_from = .bob.com #allow access from bob.com`
 > `no_access = 192.168.120.{101,105} #not allow access from the two IP.`
+
+
+Now you can try test from tinycore the telnet service.
+
+Install in linux server the lxpanel
+
+>sudo install lxpanel
+
+
+From tinycore terminal give the following commands
+
+
+>telnet 192.168.1.111
+
+if succesfull the linux server will ask for user and password
+
+give the apropriate user and password of an exissting user in linux client
+
+then as you are in telnet session
+
+> export DISPLAY=ip_of_tinycore_client:0
+> lxpanel
+
+
+you can find ip_of_tinycore_client giving in a terminal of tinycore client the command
+
+>ifconfig
+
+If everything is succesfull the lxpanel will appear in tinycore client and you can run any program
+
+
+
