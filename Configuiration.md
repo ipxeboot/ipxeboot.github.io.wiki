@@ -29,6 +29,11 @@ You can download syslinux executable from ---
 
 3) Insert the diskette to the computer and boot it.
 
+
+Now the tinycore client wiill begin to download from
+
+>http://ipxeboot.github.io/boot.txt
+
 ### Tinycore and WebServer Configuraion
 
 ### Telnet Configuration
